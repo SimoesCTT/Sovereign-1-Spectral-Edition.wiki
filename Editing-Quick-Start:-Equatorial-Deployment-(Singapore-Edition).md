@@ -1,4 +1,4 @@
-### ## **Quick Start: Equatorial Deployment (Singapore Edition)**
+
 
 This guide provides the optimized parameters for capturing NOAA-15, 18, and 19 passes specifically in high-density urban environments.
 
